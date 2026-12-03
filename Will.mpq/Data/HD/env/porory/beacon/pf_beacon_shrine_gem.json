@@ -1,4 +1,4 @@
-// beacon_c03_s01_o75
+// beacon_c07_s01_o75
 // beacon_c06_s01_o100
 {
   "dependencies": {
@@ -32,7 +32,7 @@
         {
           "type": "DecalDefinitionComponent",
           "name": "porory_beacon_q1_DecalDefinitionComponent",
-          "diffuseMap": "data/hd/env/porory/beacon/texture/beacon_c03_s01_o75.texture",
+          "diffuseMap": "data/hd/env/porory/beacon/texture/beacon_c07_s01_o75.texture",
           "normalMap": "",
           "ormMap": "",
           "edgeFade": 0.0,
@@ -67,7 +67,7 @@
         {
           "type": "DecalDefinitionComponent",
           "name": "porory_beacon_q2_DecalDefinitionComponent",
-          "diffuseMap": "data/hd/env/porory/beacon/texture/beacon_c03_s01_o75.texture",
+          "diffuseMap": "data/hd/env/porory/beacon/texture/beacon_c07_s01_o75.texture",
           "normalMap": "",
           "ormMap": "",
           "edgeFade": 0.0,
@@ -102,7 +102,7 @@
         {
           "type": "DecalDefinitionComponent",
           "name": "porory_beacon_q3_DecalDefinitionComponent",
-          "diffuseMap": "data/hd/env/porory/beacon/texture/beacon_c03_s01_o75.texture",
+          "diffuseMap": "data/hd/env/porory/beacon/texture/beacon_c07_s01_o75.texture",
           "normalMap": "",
           "ormMap": "",
           "edgeFade": 0.0,
@@ -137,7 +137,7 @@
         {
           "type": "DecalDefinitionComponent",
           "name": "porory_beacon_q4_DecalDefinitionComponent",
-          "diffuseMap": "data/hd/env/porory/beacon/texture/beacon_c03_s01_o75.texture",
+          "diffuseMap": "data/hd/env/porory/beacon/texture/beacon_c07_s01_o75.texture",
           "normalMap": "",
           "ormMap": "",
           "edgeFade": 0.0,
